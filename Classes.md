@@ -8,6 +8,7 @@ There are several different classes that can be played in the game. Each hero ha
 * Used for holding aggro
 * Primary power set: Defense
 * Secondary power set: Melee
+The tank is used for holding aggro from enemies and can take quite a beating, but does not output much damage. It is used to gather up a group of enemies and keep them from attacking the other heroes and plays an integral part of a team.
 
 ###Fighter
 * Melee attacks
@@ -16,14 +17,15 @@ There are several different classes that can be played in the game. Each hero ha
 * Does a decent amount of damage and supports the tank
 * Primary power set: Melee
 * Secondary power set: Defense
+The fighter is the standard melee class. They do a decent amount of damage but could be overwhelmed if they try to take on a larger group of enemies. These heroes fight alongside the tank to dish out damage.
 
-###Stealth
+###Ninja
 * Melee attacks
 * Low hit points
 * High damage
-* Focus on hiding, moves quickly and uses traps. Does better with single targets or assisting a tank
 * Primary power set: Melee
 * Secondary power set: Support
+The ninja does a lot of damage up close, but must be careful to remain hidden or they can be quickly overpowered. They focus on hiding and outmaneuvering enemies while delivering fatal blows. Brain over brawn, these heroes prefer to stick to the shadows and take out one enemy at a time. The ninja is the melee version of a ranger.
 
 ###Healer
 * Ranged attacks
@@ -32,20 +34,20 @@ There are several different classes that can be played in the game. Each hero ha
 * Fewer offensive powers, more useful when teamed up with damage dealing classes
 * Primary power set: Buff/Debuff
 * Secondary power set: Ranged
+This is a ranged support class. The healer heals and buffs up heroes and debuffs enemies. The healer does not have a lot of offensive attacks, but are integral to a team.
 
 ###Controller
 * Ranged attacks
 * Medium hit points
 * Medium damage
-* Focus on crowd control and area of effect attacks
-* May have pets or minions to assist them
 * Primary power set: Control
 * Secondary power set: Buff/Debuff
+The controller is a ranged class that focuses on crowd control and area of effect attacks. They also get pets or minions to assist them in battle. Controllers can change the flow of a fight with ease, and can provide healing and buffing, as well as debuff enemies. The controller is a support class which is very helpful on a team.
 
-###Blaster
+###Ranger
 * Ranged attacks
 * Low hit points
 * High damage
-* Deals a lot of damage at range, does better when assisting a tank or with single targets
 * Primary power set: Ranged
 * Secondary power set: Support
+The ranger is a ranged class that works best, well, at a range. Rangers deal a lot of damage at range, but can be overpowered quite easily. The ranger is the ranged version of a ninja.
