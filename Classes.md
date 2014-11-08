@@ -15,7 +15,6 @@ The fighter is the standard melee class. They do a decent amount of damage but c
 * Melee attacks
 * Medium hit points
 * Medium damage
-* Does a decent amount of damage and supports the tank
 * Primary power set: Melee
 * Secondary power set: Defense
 
@@ -32,7 +31,6 @@ This is a ranged support class. The healer heals and buffs up heroes and debuffs
 * Ranged attacks
 * Low hit points
 * Heals and buffs others
-* Fewer offensive powers, more useful when teamed up with damage dealing classes
 * Primary power set: Buff/Debuff
 * Secondary power set: Ranged
 
