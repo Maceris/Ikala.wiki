@@ -1,0 +1,1 @@
+There are several different classes that can be played in the game. Each hero has to pick a class when they start the game. This class determines what powers they have and how the game will be played. The class you choose is likely the biggest character decision in the game.
