@@ -8,14 +8,14 @@ The tank is used for holding aggro from enemies and can take quite a beating, bu
 * Low damage
 * Used for holding aggro
 * Primary power set: [Defense](Power-sets#defense)
-* Secondary power set: Melee
+* Secondary power set: [Melee](Power-sets#melee)
 
 ###Fighter
 The fighter is the standard melee class. They do a decent amount of damage but could be overwhelmed if they try to take on a larger group of enemies. These heroes fight alongside the tank to dish out damage.
 * Melee attacks
 * Medium hit points
 * Medium damage
-* Primary power set: Melee
+* Primary power set: [Melee](Power-sets#melee)
 * Secondary power set: [Defense](Power-sets#defense)
 
 ###Ninja
@@ -23,7 +23,7 @@ The ninja does a lot of damage up close, but must be careful to remain hidden or
 * Melee attacks
 * Low hit points
 * High damage
-* Primary power set: Melee
+* Primary power set: [Melee](Power-sets#melee)
 * Secondary power set: Support
 
 ###Healer
