@@ -7,7 +7,7 @@ The tank is used for holding aggro from enemies and can take quite a beating, bu
 * High defense
 * Low damage
 * Used for holding aggro
-* Primary power set: Defense
+* Primary power set: [Defense](Power-sets#defense)
 * Secondary power set: Melee
 
 ###Fighter
@@ -16,7 +16,7 @@ The fighter is the standard melee class. They do a decent amount of damage but c
 * Medium hit points
 * Medium damage
 * Primary power set: Melee
-* Secondary power set: Defense
+* Secondary power set: [Defense](Power-sets#defense)
 
 ###Ninja
 The ninja does a lot of damage up close, but must be careful to remain hidden or they can be quickly overpowered. They focus on hiding and outmaneuvering enemies while delivering fatal blows. Brain over brawn, these heroes prefer to stick to the shadows and take out one enemy at a time. The ninja is the melee version of a ranger.
