@@ -24,28 +24,28 @@ The ninja does a lot of damage up close, but must be careful to remain hidden or
 * Low hit points
 * High damage
 * Primary power set: [Melee](Power-sets#melee)
-* Secondary power set: Support
+* Secondary power set: [Support](Power-sets#support)
 
 ###Healer
 This is a ranged support class. The healer heals and buffs up heroes and debuffs enemies. The healer does not have a lot of offensive attacks, but are integral to a team.
 * Ranged attacks
 * Low hit points
 * Heals and buffs others
-* Primary power set: Buff/Debuff
-* Secondary power set: Ranged
+* Primary power set: [Buff/Debuff](Power-sets#buffdebuff)
+* Secondary power set: [Ranged](Power-sets#ranged)
 
 ###Controller
 The controller is a ranged class that focuses on crowd control and area of effect attacks. They also get pets or minions to assist them in battle. Controllers can change the flow of a fight with ease, and can provide healing and buffing, as well as debuff enemies. The controller is a support class which is very helpful on a team.
 * Ranged attacks
 * Medium hit points
 * Medium damage
-* Primary power set: Control
-* Secondary power set: Buff/Debuff
+* Primary power set: [Control](Power-sets#control)
+* Secondary power set: [Buff/Debuff](Power-sets#buffdebuff)
 
 ###Ranger
 The ranger is a ranged class that works best, well, at a range. Rangers deal a lot of damage at range, but can be overpowered quite easily. The ranger is the ranged version of a ninja.
 * Ranged attacks
 * Low hit points
 * High damage
-* Primary power set: Ranged
-* Secondary power set: Support
+* Primary power set: [Ranged](Power-sets#ranged)
+* Secondary power set: [Support](Power-sets#support)
