@@ -1,5 +1,4 @@
-There are several different classes that can be played in the game. Each hero has to pick a class when they start the game. This class determines what powers they have and how the game will be played. The class you choose is likely the biggest character decision in the game. 
-Classes have access to two main power sets (primary and secondary) as well as a travel power set.
+There are several different classes that can be played in the game. Each hero has to pick a class when they start the game. This class determines what powers they have and how the game will be played. The class you choose is likely the biggest character decision in the game.
 
 ###Tank
 The tank is used for holding aggro from enemies and can take quite a beating, but does not output much damage. It is used to gather up a group of enemies and keep them from attacking the other heroes and plays an integral part of a team.
