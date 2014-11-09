@@ -12,4 +12,4 @@ Two nodes may not have the same name. Each node has a version, and if there is a
 Used for transmitting data between the nodes and for handling in-game events. Classes can register/unregister with the system to be informed of certain events. The events are dispatched from a queue using a thread devoted to the events.
 
 ##Logging
-Logs information and warnings. It defaults to the system output streams, but also is capable of outputting logging information to a console or files. Logging info has levels of importance, so what is shown in the output is customizable. Logging output is handled similarly to how events are dispatched, which is logs are dispatched from a queue using a thread devoted to that purpose.
+Logs information and warnings. It defaults to the system output streams, but also is capable of outputting logging information to a console or files. Logging info has levels of importance, so what is shown in the output is customizable. Logs are dispatched from a queue using a thread devoted to that purpose.
