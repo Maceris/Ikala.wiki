@@ -1,1 +1,0 @@
-[Wiki Home Page](/KingOfL33t/Ikala/wiki)
