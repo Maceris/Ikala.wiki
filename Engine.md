@@ -1,7 +1,7 @@
 #Subsystems
 
 ##Node manager
-Handles nodes. Nodes are discreet subsystems that interact with each other to make up the server. They can be loaded, unloaded, enabled and disabled all while the game is running. This is similar to how package management works on some Linux systems, or plugins in the popular Bukkit server for the game Minecraft. They each have a name (such as "console" or "event-manager"), which follow these naming rules:
+Handles nodes. Nodes are discreet subsystems that interact with each other to make up the server. They can be loaded, unloaded, enabled and disabled all while the game is running. This is similar to how package management works on some Linux systems. They each have a name (such as "console" or "event-manager"), which follow these naming rules:
 * Named something simple that describes what the node is and does
 * All lower case, using 'a'-'z', '0'-'9', and '-'
 * '-' is used for separating words instead of space
