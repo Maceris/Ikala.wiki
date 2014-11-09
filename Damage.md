@@ -1,4 +1,4 @@
-Damage reduces hit points of a target. Damage done is decreased by the target's defense. Damage may be normal damage, done at the time of the attack, or damage over time (DoT). Damage over time deals out the damage periodically over a set period of time.
+Damage reduces hit points of a target. Damage done is decreased by the target's defense. Damage may dealt immediately or over time. Damage over time (DoT) deals out the damage periodically over a set period of time.
 
 #Damage types
 
