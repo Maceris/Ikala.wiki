@@ -2,8 +2,11 @@ Welcome to the Knights of Ikala wiki!
 This wiki contains information about the game itself, as well as the code that goes into running it.
 
 About the game:
+* [Characters](Characters)
 * [Classes](Classes)
-* [Power sets](Power-sets)
+* [Damage](Damage)
+* [Power Sets](Power-sets)
+* [Power Types](Power-types)
 
 About the server code:
 * General
