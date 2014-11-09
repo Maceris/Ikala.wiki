@@ -1,1 +1,1 @@
-[Wiki Home Page](/)
+[Wiki Home Page](/wiki)
