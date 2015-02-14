@@ -3,8 +3,6 @@
 [1]: https://github.com/KingOfL33t/ikala-wiki-resources/blob/master/Ikala/1.0.png "1"
 [2]: https://github.com/KingOfL33t/ikala-wiki-resources/blob/master/Ikala/2.0.png "2"
 
-# Types
-
 # Type Chart
 
 | DEF> ATK\/ | Fi | Wa | Ro | Wi | Li | Da | To | El | Ps | Ic | Pl | Fi | Gh | Be | Ma | So | Nu | No | Ic |
