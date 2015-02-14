@@ -1,3 +1,6 @@
+Inline-style: 
+![alt text](https://github.com/KingOfL33t/Ikala/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+
 # Types
 
 # Type Chart
