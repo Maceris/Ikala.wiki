@@ -2,4 +2,4 @@ Entities represent many different things. It has a name and components, and what
 
 #Types of Entity
 Currently there are these main classes of Entity
-* Player
+* [[Player]]
