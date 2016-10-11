@@ -2,7 +2,7 @@ Components are a large part of an what makes up an entity. All entities are esse
 
 #Types of component
 ##Effects
-Allows the entity to have effects applied to it.
+Allows the entity to have effects applied to it. (W.I.P.)
 ##Health
 Provides health to an entity. Typically it will be some positive number, and when it reaches zero, the entity is destroyed. This has min/max possible values, default min/max values. It also allows you to get, set, and modify health and min/max health values, as well as toggle immortality for an entity.
 ##Inventory
