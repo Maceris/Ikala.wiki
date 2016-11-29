@@ -1,1 +1,1 @@
-Welcome to the Knights of Ikala wiki!
+Welcome to the Ikala wiki! Various pages are linked to in the sidebar.
